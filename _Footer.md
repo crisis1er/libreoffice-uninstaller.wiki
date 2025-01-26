@@ -12,7 +12,7 @@
 Report an Issue
 Contribute
 🐧 System
-Compatible with OpenSUSE
-Safe Uninstallation of LibreOffice
+* Compatible with OpenSUSE
+* Safe Uninstallation of LibreOffice
 
 © 2024 LibreOffice Uninstaller. Licence MIT.
