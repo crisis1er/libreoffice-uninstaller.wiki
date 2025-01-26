@@ -14,7 +14,7 @@ This guide provides a comprehensive, step-by-step process to remove LibreOffice 
 
 1. Remove LibreOffice Packages
 
-`sudo zypper rm libreoffice*`
+ ` sudo zypper rm libreoffice* `
 
 * Purpose: Removes all core LibreOffice packages
 * Note: Wildcard * ensures comprehensive removal
