@@ -53,8 +53,6 @@ This guide provides a comprehensive, step-by-step process to remove LibreOffice 
 💡 **Tip**
 If any package is not found, the command will skip it without stopping the entire process.
 
-Would you like me to explain the purpose of each library being removed?
-
 `sudo zypper rm libabw libcdr libclucene-contribs-lib1 libclucene-core1 libclucene-shared1 libcmis libe-book libeot0 libepubgen libetonyek libexttextcat libfreehand libixion liblangtag1 libmspub libmwaw libmythes libnumbertext libnumbertext-data libodfgen liborcus libpagemaker libqxp librepository librevenge libserializer libstaroffice libvisio libwpd libwpg libwps libzmf libreoffice-icon-themes libreoffice-share-linker libreoffice-branding-openSUSE`
 
 5. **Lock Package to Prevent Reinstallation**
@@ -67,9 +65,14 @@ Would you like me to explain the purpose of each library being removed?
 
 6. **Verify Remaining Packages**
 
+`rpm -qa | grep libreoffice`
+
 * Purpose: Checks for any remaining LibreOffice packages
+
 Outcome:
+
         Empty result = Complete removal
+
         Packages listed = Manual cleanup required
 
 7. **Check Current Package Locks**
@@ -98,5 +101,5 @@ If you change your mind:
 
 `sudo zypper rl libreoffice*`
  
-### Reinstall LibreOffice using sudo zypper install libreoffice
+* Reinstall LibreOffice using sudo zypper install libreoffice
 
