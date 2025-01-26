@@ -1,6 +1,6 @@
 ---
 
-🔗 **Liens Rapides**
+🔗 **Quick Links**
 - [Wiki](https://github.com/crisis1er/libreoffice-uninstaller/wiki/Safely-Uninstall-LibreOffice-Completely-on-OpenSUSE)
 - [Script](https://github.com/crisis1er/libreoffice-uninstaller)
 - [Dépannage](/Troubleshooting)
