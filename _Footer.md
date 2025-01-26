@@ -13,4 +13,4 @@
 - Compatible OpenSUSE
 - Désinstallation sécurisée de LibreOffice
 
-© 2024 LibreOffice Uninstaller. Tous droits réservés.
+© 2024 LibreOffice Uninstaller. Licence MIT.
