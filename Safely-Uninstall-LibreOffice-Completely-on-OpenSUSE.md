@@ -77,9 +77,10 @@ Outcome:
 
     rpm -qa | grep libreoffice
 
-> Purpose: Checks for any remaining LibreOffice packages
+**Purpose**: Checks for any remaining LibreOffice packages
 
 > Empty result = Complete removal
+
 > Packages listed = Manual cleanup required
 
 7. **Check Current Package Locks**
