@@ -6,12 +6,11 @@
 - [Dépannage](/Troubleshooting)
 
 📧 **Contact**
-- [Signaler un problème](https://github.com/crisis1er/libreoffice-uninstaller/issues)
-- [Contribuer](https://github.com/crisis1er/libreoffice-uninstaller/blob/main/CONTRIBUTING.md)
+- [Report an Issue](https://github.com/crisis1er/libreoffice-uninstaller/issues)
+- [Contribute](https://github.com/crisis1er/libreoffice-uninstaller/blob/main/CONTRIBUTING.md)
 
-Report an Issue
-Contribute
 🐧 System
+
 * Compatible with OpenSUSE
 * Safe Uninstallation of LibreOffice
 
