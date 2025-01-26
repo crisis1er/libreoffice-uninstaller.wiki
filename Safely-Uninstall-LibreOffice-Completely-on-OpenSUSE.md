@@ -14,7 +14,9 @@ This guide provides a comprehensive, step-by-step process to remove LibreOffice 
 
 1. Remove LibreOffice Packages
 
- ` sudo zypper rm libreoffice* `
+Outcome:
+
+    sudo zypper rm libreoffice* 
 
 * Purpose: Removes all core LibreOffice packages
 * Note: Wildcard * ensures comprehensive removal
@@ -22,7 +24,9 @@ This guide provides a comprehensive, step-by-step process to remove LibreOffice 
 
 2. Remove LibObasis Packages
 
-`sudo zypper rm libobasis*`
+Outcome:
+
+     sudo zypper rm libobasis*
 
 * Purpose: Targets packages from official archives
 * Scenario: Useful if installed via non-standard methods
@@ -30,7 +34,9 @@ This guide provides a comprehensive, step-by-step process to remove LibreOffice 
 
 3. **Delete Personal Configuration**
 
-`rm -rf ~/.config/libreoffice`
+Outcome:
+
+    rm -rf ~/.config/libreoffice
 
 * Purpose: Removes user-specific settings
 * Location: Cleans personal preferences and configurations
@@ -61,23 +67,26 @@ If any package is not found, the command will skip it without stopping the entir
 * Use Case: Useful for system maintenance
 * Flexibility: Can be removed later if needed
 
-`sudo zypper addlock libreoffice*`
+Outcome:
+
+    sudo zypper addlock libreoffice*
 
 6. **Verify Remaining Packages**
 
-`rpm -qa | grep libreoffice`
-
-* Purpose: Checks for any remaining LibreOffice packages
-
 Outcome:
 
-        Empty result = Complete removal
+    rpm -qa | grep libreoffice
 
-        Packages listed = Manual cleanup required
+> Purpose: Checks for any remaining LibreOffice packages
+
+> Empty result = Complete removal
+> Packages listed = Manual cleanup required
 
 7. **Check Current Package Locks**
 
-`zypper locks`
+Outcome:
+
+    zypper locks
 
 * Purpose: Displays current package locks
 * Verification: Confirms LibreOffice lock status
@@ -99,7 +108,9 @@ If you change your mind:
 
 * Remove package locks
 
-`sudo zypper rl libreoffice*`
+Outcome:
+
+    sudo zypper rl libreoffice*
  
 * Reinstall LibreOffice using sudo zypper install libreoffice
 
