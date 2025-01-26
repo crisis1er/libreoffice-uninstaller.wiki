@@ -9,8 +9,10 @@
 - [Signaler un problème](https://github.com/crisis1er/libreoffice-uninstaller/issues)
 - [Contribuer](https://github.com/crisis1er/libreoffice-uninstaller/blob/main/CONTRIBUTING.md)
 
-🐧 **Système**
-- Compatible OpenSUSE
-- Désinstallation sécurisée de LibreOffice
+Report an Issue
+Contribute
+🐧 System
+Compatible with OpenSUSE
+Safe Uninstallation of LibreOffice
 
 © 2024 LibreOffice Uninstaller. Licence MIT.
